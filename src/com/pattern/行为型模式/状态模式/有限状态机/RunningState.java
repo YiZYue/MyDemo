@@ -1,0 +1,25 @@
+package com.pattern.行为型模式.状态模式.有限状态机;
+
+//具体状态类
+public class RunningState extends LiftState{
+    @Override
+    public void open() {
+
+    }
+
+    @Override
+    public void close() {
+
+    }
+
+    @Override
+    public void run() {
+        System.out.println("电梯运行...");
+    }
+
+    @Override
+    public void stop() {
+        super.context.setLiftState(context.STOPPING_STATE);
+        super.context.getLiftState().stop();
+    }
+}

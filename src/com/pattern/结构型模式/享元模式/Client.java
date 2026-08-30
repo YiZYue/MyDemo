@@ -1,0 +1,19 @@
+package com.pattern.结构型模式.享元模式;
+
+public class Client {
+    public static void main(String[] args) {
+        //获取I图形对象
+        AbstractBox box1 = BoxFactory.getInstance().getShape("I");
+        box1.display("灰色");
+
+        AbstractBox box2 = BoxFactory.getInstance().getShape("L");
+        box2.display("绿色");
+
+        AbstractBox box3 = BoxFactory.getInstance().getShape("O");
+        box3.display("白色");
+
+//        System.out.println(box1);
+//        System.out.println(box2);
+//        System.out.println(box3);
+    }
+}
